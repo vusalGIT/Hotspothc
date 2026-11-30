@@ -162,4 +162,3 @@ make package
 
 Köhnə diaqnostika aləti (`cmd/hotspothc-probe`) quraşdırılmır və paketə daxil deyil; kodu və testləri qalır.
 
-Dizayn qeydləri: [ANALYSIS.md](ANALYSIS.md), [EXPERIMENTAL_AP_STA.md](EXPERIMENTAL_AP_STA.md).
